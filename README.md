@@ -2,26 +2,31 @@
 
 **Google Certified Professional Machine Learning Engineer | Gemini Enterprise Forward Deployed Engineer Bootcamp | AMD ROCm Certified Associate | Cloud & Google Workspace Support @ TCS**
 
-I bridge live enterprise cloud troubleshooting with hands-on Machine Learning and Generative AI engineering—supporting **15+ enterprise Google Workspace Administrators daily** across live Google Meet, chat, and email (90%+ CSAT & QA) while building containerized **Vertex AI**, **Gemini**, **ADK**, and **Python** solutions on Google Cloud.
+I bridge live enterprise cloud troubleshooting with hands-on Machine Learning, Agentic AI, and Cloud Security engineering—supporting **15+ enterprise Google Workspace Administrators daily** across live Google Meet, chat, and email (90%+ CSAT & QA) while building production-style **Vertex AI**, **Google ADK**, **A2A/MCP**, **Model Armor**, and **Terraform** systems on Google Cloud.
 
 🔗 **LinkedIn:** [linkedin.com/in/vishal-xavier](https://www.linkedin.com/in/vishal-xavier) · ☁️ **Google Cloud Skills:** [Public Profile](https://partner.skills.google/public_profiles/3580443c-6cf9-437c-ba03-3d0e070086bc) · ✉️ **Email:** [xaviervishal768@gmail.com](mailto:xaviervishal768@gmail.com)
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured AI & Cloud Engineering Portfolio
 
-#### [**Gemini Multimodal AI Studio**](https://github.com/xaviervishal768/gemini-multimodal-studio)
-> Production-ready, containerized multimodal Generative AI web app built with **Python**, **Streamlit**, **Docker**, and the unified **Google Gen AI SDK (`google-genai`)** on **Google Cloud Vertex AI (Gemini 3.8 Flash)**.
-> - Four interactive workspaces: structured creative writing, marketing campaign synthesis, GCS-backed video understanding/geolocation, and multi-image visual reasoning.
-> - Includes centralized content safety guardrails, **Google Cloud Logging** observability, and serverless deployment on **Google Cloud Run**.
+| Project | Highlights & Impact | Stack |
+| :--- | :--- | :--- |
+| [**Gemini Multimodal AI Studio**](https://github.com/xaviervishal768/gemini-multimodal-studio) | Containerized 4-workspace multimodal GenAI web app (text, campaigns, GCS video intelligence, multi-image reasoning) with safety guardrails & telemetry | Python, Streamlit, Vertex AI (Gemini 3.8 Flash), Docker, Cloud Run, Cloud Logging |
+| [**Zero-Trust AI Agent Governance**](https://github.com/xaviervishal768/Secure-AI-Agents-Zero-Trust-Perimeters-and-Inline-Governance) | Zero-Trust Agent Gateway, IAP perimeters, inline Model Armor prompt-injection defense & Cloud DLP PII protection for MCP tool calls | Terraform, Vertex AI Agent Runtime, Model Armor, Cloud DLP, IAP, MCP, Python |
+| [**Agent Identity Foundation**](https://github.com/xaviervishal768/Agent-Identity-Foundation) | Zero-Secret, Zero-Trust multi-agent authentication for GitHub & Salesforce agents with Memory Bank and automated unit/E2E/eval suites | Google ADK 2.4+, SPIFFE, Agent Identity Auth Manager, A2A, MCP, FastAPI, Terraform |
+| [**Agentic Cost & Token Optimization**](https://github.com/xaviervishal768/Cost-token-Estimation-Analysis-and-Optimization) | Event-level Usage Ledger cutting multi-agent query cost by **>56%** ($0.0113/query) while maintaining **0.9062 correctness** via caching & model tiering | Vertex AI, Context & Semantic Caching, Python, Jupyter, Eval Datasets |
+| [**Coding Agent Hill-Climbing**](https://github.com/xaviervishal768/Coding-Agent-Hill-Climbing) | Evaluation-driven ADK harness optimization raising 5-task SWE benchmark pass rates from **20–40% → 100%** with sandboxed tools & trajectory analysis | Google ADK, Vertex AI, Gemini Flash-Lite, Docker, Cloud Build, Python |
+| [**Multi-Agent Observability & Security**](https://github.com/xaviervishal768/Observe-and-Secure-a-Multi-Agent-System-Challenge-Lab) | Cross-runtime distributed tracing, asset discovery & automated least-privilege IAM remediation across specialist A2A/MCP agents | Google ADK 2.x, OpenTelemetry, Cloud Trace, A2A, MCP, Terraform |
+| [**Autorater Reliability & Hill-Climbing**](https://github.com/xaviervishal768/Hillclimbing-with-Autoraters) | LLM-as-a-Judge autorater reliability engineering (mitigating score homogeneity traps) & iterative skill refinement for investment analysis | Google ADK, Vertex AI Evaluation, Modular Agent Skills, Python 3.13 |
 
 ---
 
 ### 🛠️ Tech Stack & Focus Areas
 
-- **AI & Machine Learning:** Google Cloud Vertex AI, Gemini Enterprise, Agent Development Kit (ADK), Agent Gateway / Registry / Evaluation, Model Armor, BigQuery ML, AMD ROCm
-- **Cloud & Workspace:** Google Cloud Platform (GCP), Cloud Run, Cloud Logging, Workforce Identity Federation, Google Workspace Administration & Security
-- **Languages & Tools:** Python, JavaScript (Node.js / Express), SQL (PostgreSQL), Bash, Streamlit, Docker, Git / GitHub, REST APIs
+- **AI & Agentic Systems:** Google Cloud Vertex AI, Gemini Enterprise, Agent Development Kit (ADK), A2A & MCP Protocols, Agent Evaluation & Autoraters, Model Armor, Cloud DLP, BigQuery ML, AMD ROCm
+- **Cloud, Security & Infra:** Google Cloud Platform (GCP), Terraform, Cloud Run, Cloud Logging, OpenTelemetry / Cloud Trace, IAP, SPIFFE / Agent Identity, Google Workspace Administration
+- **Languages & Tools:** Python, FastAPI, Streamlit, Docker, SQL (PostgreSQL), JavaScript (Node.js), Bash, Pytest, Git / GitHub
 
 ---
 
@@ -32,10 +37,9 @@ I bridge live enterprise cloud troubleshooting with hands-on Machine Learning an
 - **AMD Developer:** [AMD ROCm Certified Associate](https://www.credly.com/badges/a45c32c8-8610-4a36-a048-60cb44e17010/linked_in_profile) *(Nov 2026 – Nov 2028)*
 - **Google:** [Certified Partner Specialist — Gemini Enterprise Deployment](https://www.credly.com/badges/2f3904b1-92dc-4720-bba3-0e7f09c1f2e2/linked_in_profile) *(Sep 2026)*
 - **Google Cloud:** Agent Development Kit (ADK), Model Armor, BigQuery ML & Google Workspace Administration — [View all badges](https://partner.skills.google/public_profiles/3580443c-6cf9-437c-ba03-3d0e070086bc)
-- **freeCodeCamp:** Relational Database, Data Visualization, Front End Development Libraries, JavaScript Algorithms & Data Structures
 
 ---
 
 ### 📫 Open To
 
-Opportunities in **Forward Deployed AI Engineering**, **Cloud / AI Solutions Engineering**, **Cloud Technical Support Engineering (GCP / Workspace)**, and **Junior / Associate ML & GenAI Engineering**.
+Opportunities in **Forward Deployed AI Engineering**, **Cloud / AI Solutions Engineering**, **Cloud Technical Support Engineering (GCP / Workspace)**, and **Associate ML & GenAI Engineering**.
